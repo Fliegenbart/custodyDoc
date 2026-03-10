@@ -1,0 +1,6 @@
+{
+  "appId": "com.custodydoc.app",
+  "appName": "CustodyDoc",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
